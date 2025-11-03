@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Kranky&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+  <title>My Portfolio</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; scroll-behavior: smooth; }
+    body { font-family: Arial, sans-serif; background: #f9f9f9; color: #333; }
+
+    /* Navigation */
+    nav {
+      background: #333;
+      color: white;
+      display: flex;
+      justify-content: center;
+      padding: 15px 0;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 0 20px;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+    nav a:hover { color: #00bcd4; }
+
+    /* Section Style */
+    section {
+      padding: 70px 20px;
+      min-height: 100vh;
+      text-align: center;
+    }
+    h1, h2 {
+      color: #222;
+      margin-bottom: 20px;
+    }
+    p {
+      max-width: 600px;
+      margin: 0 auto 20px auto;
+      line-height: 1.6;
+    }
+
+    /* Home Section */
+    #home {
+      /* background: linear-gradient(to bottom right, #ececec, #0b2942); */
+      background: black;
+      color: white;
+    }
+    .text{
+        position: absolute;
+        bottom: 250px;   /* distance from bottom */
+        right: 100px;    /* distance from right */
+        color: rgb(0, 0, 0);   /* text color */
+        text-decoration: underline  !important;
+    }
+    #name1{
+        color: #d1d1d1;
+        /* font-family: "Kranky", serif; */
+        font-family:  "Zalando Sans SemiExpanded", sans-serif;;
+        font-weight: 400;
+        font-style: normal;
+
+    }
+    #about1
+    {
+      /* background: linear-gradient(to bottom right, #ececec, #0b2942);   */
+      background: black;
+    }
+    .container-about p{
+        font-size: 25px;
+        color:  whitesmoke;
+    }
+  
+
+
+    /* Projects */
+   
+    #projects
+    {
+        /* background: linear-gradient(to bottom right, #ececec, #0b2942); */
+        background: black;
+    }
+    .project {
+      background: rgba(255, 255, 255, 0.777);
+      border-radius: 8px;
+      padding: 20px;
+      margin: 20px auto;
+      max-width: 600px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    }
+
+    /* Contact Form */
+    #contact
+    {
+         /* background: linear-gradient(to bottom right, #ececec, #0b2942);  */
+         background: black;
+    }
+    form {
+      max-width: 400px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+    }
+    input, textarea {
+      margin: 10px 0;
+      padding: 10px;
+      border: 1px solid #ccc;
+      border-radius: 4px;
+    }
+    button {
+      padding: 10px;
+      background: #333;
+      color: rgb(255, 0, 0);
+      border: none;
+      border-radius: 4px;
+      cursor: pointer;
+    }
+    button:hover { background: #00bcd4; }
+
+    footer 
+    {
+      text-align: center;
+      background: #333;
+      color: white;
+      padding: 10px 0;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#about1">About</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <!-- Home Section -->
+  <section id="home">
+    <!-- <div class="container mb-5 me-5">
+       <u> <h1 class="text">Mohammed Sinan Azad</h1></u>
+    </div> -->
+    
+    <!-- <p>Hello! I’m <b>Your Name</b>, a passionate web developer and BSc Computer Science graduate.</p>
+    <p>I enjoy building simple, creative, and responsive websites using HTML, CSS, Python, and Django.</p> -->
+    <!-- <div class="d-flex align-items-left" style="height:100vh;">
+  <img src="sinan 1.png" class="img-fluid" alt="..." style="max-height:100vh; width:500px; margin-left:10px;border: 1px #333 solid;">
+</div> -->
+<div class="row g-0 vh-100">
+  <div class="col-md-6 d-flex align-items-center justify-content-start">
+    <img src="sinan 1.png" class="img-fluid" style="max-height:100vh; padding-left:0px;border: 3px solid black;" alt="Portfolio Image">
+  </div>
+  <div class="col-md-6 d-flex align-items-center justify-content-center">
+    <h1 id="name1"><u>Mohammed Sinan Azad</u></h1>
+  </div>
+</div>
+
+
+  </section>
+
+  <!-- About Section -->
+  <section id="about1">
+   <b> <h2 style="color: white;">About Me</h2></b>
+   <hr style="color: white;">
+    <!-- <p>I am a tech enthusiast who loves solving problems and learning new technologies.  
+    My focus areas are <b>web development</b>, <b>Django backend</b>, and <b>data analytics</b><b>laravel</b><b>bootstrap</b>.</p>
+    <p>My goal is to create digital solutions that make life easier and more efficient.</p> -->
+    <div class="container-about">
+    <!-- <h2>About Me</h2> -->
+    <p>
+      I am a <b>B.Sc. Computer Science</b> graduate from <b>Sir Syed Institute (2025)</b> with a passion for technology and problem-solving. 
+      I specialize in <b>Python </b>, <b>Laravel</b>, <b>Bootstrap</b>, and <b>MySQL</b> for web development.
+    </p>
+    
+    <p>
+      I also have knowledge in <b>Data Analytics</b>, working with data to uncover insights, visualize information, and make informed decisions. 
+      I enjoy using tools like <b>Python (Pandas, NumPy, Matplotlib)</b> to analyze datasets and create meaningful reports.
+    </p>
+    
+    <p>
+      I gained practical experience at <b>Evento Smart Solutions LLC, Dubai</b>, and I am eager to continue learning and building solutions that combine both web development and data-driven insights.
+    </p>
+  </div>
+</section>
+
+
+  </section>
+
+  <!-- Projects Section -->
+  <section id="projects">
+    <h2 style="color: white;">My Projects</h2>
+    <hr style="color: white;">
+    <div class="project">
+      <h3>Intergrated Property Managment System</h3>
+      <p>A full web app to manage property data (add, update, delete records)Payment list the property genrate bills using stripe.</p>
+    </div>
+    <div class="project">
+      <h3>Train Schedule</h3>
+      <p>Displays train schedules from Kannur to various destinations using website.</p>
+    </div>
+    <div class="project">
+      <h3>Personal Portfolio Website</h3>
+      <p>This single-page website showcasing my skills and projects — made with HTML & CSS only.</p>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact">
+    <h2 style="color: white;">Contact Me</h2>
+    <hr style="color: white;">
+    <form>
+      <input type="text" placeholder="Your Name" required>
+      <input type="email" placeholder="Your Email" required>
+      <textarea rows="4" placeholder="Your Message"></textarea>
+      
+      <button type="submit">Send Message</button>
+    </form>
+  </section>
+
+  <footer>
+    © 2025 Mohammed Sinan Azad — All Rights Reserved
+  </footer>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+</body>
+</html>
